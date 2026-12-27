@@ -17,7 +17,7 @@ def run_shell(cmd):
     return result.returncode == 0
 
 try:
-    import google.colab  # noqa: F401
+    import google.colab  
     IN_COLAB = True
 except ImportError:
     IN_COLAB = False
@@ -58,9 +58,6 @@ print(subprocess.run([MONGOD_BIN, "--version"], capture_output=True, text=True).
 
 
 #START MONGODB AND RECORD THE ENVIRONMENT
-# The server runs on `localhost:27017` with a fixed 2 GB WiredTiger cache, so every size and configuration runs with the same memory budget.
-
-
 import json, platform, time
 import numpy as np
 import pandas as pd
